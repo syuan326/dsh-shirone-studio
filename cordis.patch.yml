@@ -1,0 +1,14 @@
+# DeepSeek Harness bundle patch for dsh-shirone-studio
+# Shirone（Astro 7 + Svelte 5）博客内容管理、校验、缩略图与构建工作台插件
+# repoPath 留空时，按以下顺序自动探测：
+#   1. 环境变量 SHIRONE_REPO_PATH
+#   2. 当前工作目录 ./Shirone 或当前工作目录本身
+#   3. 本插件目录上一级的 ../Shirone
+- insert:
+    - id: shirone-studio
+      name: Shirone 博客工作室
+      config:
+        repoPath: /root/blog/Shirone
+        defaultBundle: true
+        defaultDraft: true
+        taskTimeoutMs: 180000
