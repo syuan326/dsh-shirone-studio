@@ -4,47 +4,11 @@
   "description": "DeepSeek Harness plugin with visual studio dashboard & agent tools for Shirone (Astro 7 + Svelte 5) blog content, thumbnails, validation, and build workflows.",
   "type": "module",
   "main": "index.js",
-  "exports": {
-    ".": "./index.js",
-    "./client": "./client.js",
-    "./package.json": "./package.json"
-  },
-  "files": [
-    "index.js",
-    "client.js",
-    "studio.js",
-    "cordis.patch.yml",
-    "README.md"
-  ],
-  "keywords": [
-    "dsh-plugin",
-    "deepseek-harness",
-    "shirone",
-    "astro",
-    "blog",
-    "studio"
-  ],
+  "exports": { ".": "./index.js", "./client": "./client.js", "./package.json": "./package.json" },
+  "files": ["index.js", "client.js", "studio.js", "cordis.patch.yml", "README.md"],
+  "keywords": ["dsh-plugin", "deepseek-harness", "shirone", "astro", "blog", "studio"],
   "license": "MIT",
-  "engines": {
-    "node": ">=20.0.0",
-    "dsh": ">=0.3.0-rc.4 <0.4.0-0"
-  },
-  "peerDependencies": {
-    "@deepseek-ai/cordis": "^4.0.0",
-    "@deepseek-ai/dsh-tools": "*",
-    "@deepseek-ai/schemastery": "^3.18.0"
-  },
-  "dsh": {
-    "bundle": {
-      "patch": "./cordis.patch.yml"
-    },
-    "client": {
-      "platform": "web",
-      "inject": [
-        "@deepseek-ai/dsh-client-ui-renderer",
-        "@deepseek-ai/dsh-client-ui-layout",
-        "@deepseek-ai/dsh-client-ui-sidebar"
-      ]
-    }
-  }
+  "engines": { "node": ">=20.0.0" },
+  "peerDependencies": { "@deepseek-ai/cordis": "^4.0.0", "@deepseek-ai/dsh-tools": "*", "@deepseek-ai/schemastery": "^3.18.0" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" }, "client": { "platform": "web", "inject": ["@deepseek-ai/dsh-client-ui-renderer", "@deepseek-ai/dsh-client-ui-layout", "@deepseek-ai/dsh-client-ui-sidebar"] } }
 }
