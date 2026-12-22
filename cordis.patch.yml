@@ -6,7 +6,7 @@
 #   3. 本插件目录上一级的 ../Shirone
 - insert:
     - id: shirone-studio
-      name: Shirone 博客工作室
+      name: dsh-shirone-studio
       config:
         repoPath: /root/blog/Shirone
         defaultBundle: true
